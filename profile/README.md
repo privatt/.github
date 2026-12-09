@@ -1,12 +1,18 @@
-# Privatt
+# Privatt Inc.
 
-Privatt is a privacy-first software company building encrypted file storage and secure sharing tools in Quebec, Canada.
+Privatt Inc. builds software for professionals who care for clients and handle sensitive information. We serve customers in Canada and the United States.
 
-Our products are designed to keep readable data and encryption keys under the user's control:
+## Keyserta
 
-- [Privatt Vault](https://privatt.com/vault) provides client-side encrypted file storage with a choice of Privatt-hosted Canadian storage or a connected personal cloud.
-- [Privatt Secure Send](https://privatt.com/secure-send) lets people share confidential information using browser-side encryption, separately shared passphrases, and configurable expiration.
+[Keyserta](https://keyserta.com) is our main product: the connected workspace for professionals. It brings client relationships, documents and everyday business into one place, with explicit permissions that decide who can read what.
 
-Learn more about [how Privatt protects data](https://privatt.com/security), read our [privacy and encryption guides](https://privatt.com/blog), or visit [privatt.com](https://privatt.com/).
+- Learn more at [keyserta.com](https://keyserta.com)
+- Already a user? [Sign in](https://suite.keyserta.com/sign-in)
 
-Questions? Contact [support@privatt.com](mailto:support@privatt.com).
+## About this organization
+
+Our development happens on our own private infrastructure. This GitHub organization serves as our public profile.
+
+## Contact
+
+Visit [privatt.com](https://privatt.com) or write to [contact@privatt.com](mailto:contact@privatt.com).
